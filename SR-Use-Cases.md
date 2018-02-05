@@ -27,3 +27,6 @@
 9. A message box reminds the user to enter some code.
 10. The user enters the code.
 11. Resume SF-8
+
+**Alternative Flow** - User clicks cancel at any time.
+* Resume SF-9.
