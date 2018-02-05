@@ -3,7 +3,7 @@
 * Administrator - Uses the administration application to moderate the server snippet repository.
 # User Stories For Client Application - Ordered by Priority
 * As a developer, I want to be able to add code snippets, so that I can keep track of them for future use.
-* As a developer, I want to be able to add and delete folders, so that I can organize my code snippets.
+* As a developer, I want to be able to add folders, so that I can organize my code snippets.
 * As a developer, I want to be able to view my snippets, so that I can use them.
 * As a developer, I want to be able to edit my snippets, so that I can change or delete them.
 * As a developer, I want move snippets, so that I can change how they're organized.
