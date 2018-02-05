@@ -8,3 +8,5 @@ The application will allow developers to store interesting, useful, and commonly
 
 ## Documentation
 [Requirements](https://github.com/djarret1/SE2Snippopotamus_Rex/wiki/SR-Requirements)
+
+[SR-Use Cases](https://github.com/djarret1/SE2Snippopotamus_Rex/wiki/SR-Use-Cases)
