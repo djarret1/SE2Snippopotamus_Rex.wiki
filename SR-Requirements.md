@@ -29,4 +29,4 @@
 * As an administrator, I want to be able to delete accounts, so that misbehaving users can be dealt with.
 # Definitions
 * Code Snippet - An object that contains the text that represents the code being stored, as well as associated fields for a description, author, and notes.
-* Tag - A text attribute that can be attached to a code snippet. The user can sort and/or filter their collection using these tags instead of the default sort-order.
+* Tag - A text attribute that can be attached to a code snippet. The user can sort and/or filter their collection using these tags in addition to the default sort-order.
