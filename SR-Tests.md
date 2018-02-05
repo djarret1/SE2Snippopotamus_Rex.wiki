@@ -14,3 +14,9 @@ Given that the user is on the main screen, when a snippet is clicked by the user
 
 ## Editing Code Snippets
 Given that the user has selected a snippet and it is loaded in the snippet view pane, when the user makes changes and then clicks save, the changes should be reflected in the snippet when the snippet is viewed again.
+
+## Moving Code Snippets
+Given that the user is on the main screen, when a snippet is drug from one folder to another, then the snippet should now appear in the new folder.
+
+## Tagging Snippets
+Given that the user has clicked the add tag button in the snippet view pane, when the user enters a name for a tag and presses save, the tag name will appear in the tags list of the snippet.
