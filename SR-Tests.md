@@ -9,4 +9,8 @@ Given that the user is on the main screen, when a code snippet is deleted from t
 ## Adding a Folder
 Given that the user is on the main screen, when a folder is created by the user, then it should appear in the snippet browser in the location that was specified by the user.
 
+## Viewing Code Snippets
+Given that the user is on the main screen, when a snippet is clicked by the user, then it should appear in the snippet view pane with all relevant details displayed.
 
+## Editing Code Snippets
+Given that the user has selected a snippet and it is loaded in the snippet view pane, when the user makes changes and then clicks save, the changes should be reflected in the snippet when the snippet is viewed again.
