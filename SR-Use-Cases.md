@@ -10,3 +10,14 @@
 8. The user clicks the save snippet button.
 9. The add snippet view is closed.
 10. The user returns to the main view.
+
+**Alternative Flow** - User does not enter the name of the code snippet.
+
+9. A message box reminds the user to name the code snippet.
+10. The user enters the name of the code snippet.
+11. Resume SF-8.
+
+**Alternative Flow** - User does not enter an author for the code snippet.
+
+9. A default value of "unknown" will be assigned to the author.
+10. Resume SF-9.
