@@ -18,5 +18,8 @@ Given that the user has selected a snippet and it is loaded in the snippet view 
 ## Moving Code Snippets
 Given that the user is on the main screen, when a snippet is drug from one folder to another, then the snippet should now appear in the new folder.
 
-## Tagging Snippets
+## Tagging Code Snippets
 Given that the user has clicked the add tag button in the snippet view pane, when the user enters a name for a tag and presses save, the tag name will appear in the tags list of the snippet.
+
+## Filtering Code Snippets By Tag
+Given that the user is on the main screen, when a tag filter is selected from the filters list/drop-down, the snippet view pane should update to show only the snippets that are tagged with the selected tag.
