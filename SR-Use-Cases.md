@@ -21,3 +21,9 @@
 
 9. A default value of "unknown" will be assigned to the author.
 10. Resume SF-9.
+
+**Alternative Flow** - User does not enter any code.
+
+9. A message box reminds the user to enter some code.
+10. The user enters the code.
+11. Resume SF-8
