@@ -31,4 +31,4 @@ Given that the user is on the main screen, when the user enters text into the se
 Given that the user is on the main screen and does not already have an account on the server, when the user clicks the Create Account button, an account creation page is displayed allowing them to create an account on the server.
 
 ## Sharing Snippets
-Given that the user has an account on the server, when the user clicks Share Snippets, the user's snippets are displayed allowing them to choose which snippets to share.
+Given that the user has an account on the server, when the user is viewing their snippets, they will be able to check a box that will share individual snippets.
