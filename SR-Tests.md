@@ -32,5 +32,12 @@ Given that the user is on the main screen and does not already have an account o
 
 ## Sharing Snippets
 Given that the user has an account on the server and the user is viewing their snippets, when they check the Share Snippet box on a snippet, that snippet will be made available for sharing.
+
 ## Importing Snippets
 Given that the user has an account on the server, and the user is viewing the snippets on the server, when they check the Import Snippet box, that snippet will be available for local use in the Eclipse plugin, and desktop application. 
+
+## Reporting Snippets
+Given that the user has an account on the server, and the user is viewing code on the server, when they click the button to report code, they should be prompted to enter a reason for the report, and then a report should be sent to the moderation team.
+
+## Exporting Snippets to Eclipse.
+Given that the user has both the desktop application, and Eclipse plugin installed; when they click the button to export the snippet to Eclipse, they should be given a confirmation of success, and the snippet should be available for selection in Eclipse.
