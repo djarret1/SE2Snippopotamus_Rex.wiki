@@ -23,3 +23,12 @@ Given that the user has clicked the add tag button in the snippet view pane, whe
 
 ## Filtering Code Snippets By Tag
 Given that the user is on the main screen, when a tag filter is selected from the filters list/drop-down, the snippet view pane should update to show only the snippets that are tagged with the selected tag.
+
+## Searching Code Snippets
+Given that the user is on the main screen, when the user enters text into the search field, snippets matching their query are displayed.
+
+## Creating An Account on the Server
+Given that the user is on the main screen and does not already have an account on the server, when the user clicks the Create Account button, an account creation page is displayed allowing them to create an account on the server.
+
+## Sharing Snippets
+Given that the user has an account on the server, when the user clicks Share Snippets, the user's snippets are displayed allowing them to choose which snippets to share.
