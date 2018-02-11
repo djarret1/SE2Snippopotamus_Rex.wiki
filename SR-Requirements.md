@@ -6,8 +6,8 @@
 * As a developer, I want to be able to delete code snippets, so that I can remove snippets I no longer need.
 * As a developer, I want to be able to view my snippets, so that I can use them.
 * As a developer, I want to be able to edit my snippets, so that I can make changes to them.
-* As a developer, I want move snippets, so that I can change how they're organized.
-* As a developer, I want to be able to tag snippets, so that I can better organize them.
+* As a developer, I want to be able to tag snippets, so that I can organize them.
+* As a developer, I want to be able to untag snippets, so that I can organize them.
 * As a developer, I want to be able to filter snippets based on tags, so that I can see my snippets grouped in different ways.
 * As a developer, I want to be able to search my snippets, so that I can locate them easily.
 * As a developer, I want to be able to create an account on the server, so that I can share and download snippets.
