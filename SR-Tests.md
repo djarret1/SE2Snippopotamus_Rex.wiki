@@ -7,7 +7,7 @@ Given that the user is on the main view, when a new code snippet is added to the
 Given that the user is on the main view, when a code snippet is deleted from the application, then it should no longer appear in the snippet view.
 
 ## Viewing Code Snippets
-Given that the user is on the main screen, when a snippet is clicked by the user, then it should appear in the snippet view pane with all relevant details displayed.
+Given that the user is on the main view, when a snippet is clicked by the user, then it should appear in the snippet view pane with all relevant details displayed.
 
 ## Editing Code Snippets
 Given that the user has selected a snippet and it is loaded in the snippet view pane, when the user makes changes and then clicks save, the changes should be reflected in the snippet when the snippet is viewed again.
@@ -19,7 +19,7 @@ Given that the user has clicked the add tag button in the snippet view, when the
 Given that the user has selected a snippet's tag in the snippet view, when the user clicks the delete snippet button, the tag name will no longer appear in the tags list of the snippet.
 
 ## Filtering Code Snippets By Tag
-Given that the user is on the main screen, when a tag filter is selected from the filters list/drop-down, the snippet view pane should update to show only the snippets that are tagged with the selected tag.
+Given that the user is on the main view, when a tag filter is selected from the filters list/drop-down, the snippet view pane should update to show only the snippets that are tagged with the selected tag.
 
 ## Searching Code Snippets
 Given that the user is on the main view, when the user enters text into the code-search field, snippets matching the query are displayed.
