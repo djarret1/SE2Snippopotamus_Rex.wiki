@@ -9,7 +9,7 @@
 * As a developer, I want to be able to tag snippets, so that I can organize them.
 * As a developer, I want to be able to untag snippets, so that I can organize them.
 * As a developer, I want to be able to filter snippets based on tags, so that I can see my snippets grouped in different ways.
-* As a developer, I want to be able to search my snippets, so that I can locate them easily.
+* As a developer, I want to be able to search for specific code within my snippets, so that I can locate them based on some piece of code I remember.
 * As a developer, I want to be able to create an account on the server, so that I can share and download snippets.
 * As a developer, I want to be able to share my snippets, so that others may benefit from them.
 * As a developer, I want to import snippets that others have shared, so that I have them stored locally.
