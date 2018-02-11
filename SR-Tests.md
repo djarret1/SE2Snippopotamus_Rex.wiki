@@ -1,5 +1,8 @@
 # Acceptance Tests
 
+## Assumptions
+* A snippet will be selected in the application at all times.
+
 ## Adding Code Snippets
 Given that the user is on the main view, when a new code snippet is added to the application, then it should appear in the snippet view.
 
