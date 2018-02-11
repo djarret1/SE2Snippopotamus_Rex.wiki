@@ -21,11 +21,19 @@ Given that the user has clicked the add tag button in the snippet view, when the
 ## Untagging Code Snippets
 Given that the user has selected a snippet's tag in the snippet view, when the user clicks the delete tag button, the tag name will no longer appear in the tags list of the snippet.
 
+##-Untagging Code Snippets
+Given that the user has NOT selected a snippet's tag in the snippet view, when the user clicks the delete tag button, then nothing happens.
+
 ## Filtering Code Snippets By Tag
-Given that the user is on the main view, when a tag filter is selected from the filters list/drop-down, the snippet view pane should update to show only the snippets that are tagged with the selected tag.
+Given that the user is on the main view, when a tag filter is selected from the filters list, the snippet view pane should update to show only the snippets that are tagged with the selected tag.
+
+## Filtering Code Snippets By Tag
+Given that the user is on the main view, when no tag filter is selected from the filters list, the all local code snippets should be available.
 
 ## Searching Code Snippets
-Given that the user is on the main view, when the user enters text into the code-search field, snippets matching the query are displayed.
+Given that the user is on the main view, when the user enters text into the code-search field that exists within one or more snippets, then snippets matching the query are displayed.
+
+Given that the user is on the main view, when the user enters text into the code-search field that does NOT exist within any snippets, then no snippets are displayed.
 
 ## Creating An Account on the Server
 Given that the user is on the main view, when the user clicks the Create Account button, an account creation view is displayed allowing them to create an account on the server.
