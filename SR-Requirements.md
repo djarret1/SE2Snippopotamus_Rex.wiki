@@ -18,11 +18,10 @@
 # User Stories for Administration Application - Ordered by Priority
 * As an administrator, I want to be able to approve snippets, so that only moderated data is added to the server.
 * As an administrator, I want to be able to disable flagged snippets temporarily, so that I can review them and decide what to do next.
-* As an administrator, I want to be able to move snippets, so that snippets can be more easily located.
+* As an administrator, I want to be able to change snippet tags, so that snippets are organized properly.
 * As an administrator, I want to be able to edit snippets, so that only correct data is on the server.
 * As an administrator, I want to be able to add code snippets, so that instead of editing a snippet I can add a new correct version.
 * As an administrator, I want to be able to delete snippets, so that incorrect or inappropriate snippets don't clog up the user experience.
-* As an administrator, I want to be able to add and delete folders, so that snippets on the server can be better organized.
 * As an administrator, I want to be able to search snippets, so that I can more easily locate snippets.
 * As an administrator, I want to be notified when a snippet is flagged by a user, so that I can inspect it.
 * As an administrator, I want to be able to block accounts, so that misbehaving users can be dealt with.
