@@ -42,7 +42,7 @@ Given that the user has entered all relevant information into the create account
 Given that the user has NOT entered all relevant information into the create account view, when the user presses the submit button, then they are alerted to enter all relevant information before submitting again.
 
 ## Sharing Snippets
-Given that the user has an account on the server and the user is viewing their snippets, when they check the Share Snippet box on a snippet, that snippet will be made available for sharing.
+Given that the user has an account on the server and the user is viewing their snippets, when they check the Share Snippet button, then the snippet will be made available for sharing.
 
 ## Importing Snippets
 Given that the user has an account on the server, and the user is viewing the snippets on the server, when they check the Import Snippet box, that snippet will be available for local use in the Eclipse plugin, and desktop application. 
