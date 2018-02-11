@@ -4,7 +4,7 @@ This wiki will document the requirements and manual testing for each component o
 
 ## Purpose
 
-The application will allow developers to store interesting, useful, and commonly used code snippets in a centralized location. The developer can organize their snippets in a hierarchical manner, or by using custom tags. Snippets can be shared with other developers through a moderated, centralized server. An Eclipse plugin will allow the developer to import commonly-used code snippets into the Eclipse IDE from their local snippet collection, or from the central server.
+The application will allow developers to store interesting, useful, and commonly used code snippets in a centralized location. The developer can organize their snippets in by using custom tags. Snippets can be shared with other developers through a moderated, centralized server. An Eclipse plugin will allow the developer to import commonly-used code snippets into the Eclipse IDE from their local snippet collection, or from the central server.
 
 ## Documentation
 [Requirements](https://github.com/djarret1/SE2Snippopotamus_Rex/wiki/SR-Requirements)
