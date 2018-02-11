@@ -37,6 +37,10 @@ Given that the user is on the main view, when the user enters text into the code
 ## Creating An Account on the Server
 Given that the user is on the main view, when the user clicks the Create Account button, an account creation view is displayed allowing them to create an account on the server.
 
+Given that the user has entered all relevant information into the create account view, and the user does not currently have an account, when the user presses the submit button, then an account is created and the user is notified of their success.
+
+Given that the user has NOT entered all relevant information into the create account view, when the user presses the submit button, then they are alerted to enter all relevant information before submitting again.
+
 ## Sharing Snippets
 Given that the user has an account on the server and the user is viewing their snippets, when they check the Share Snippet box on a snippet, that snippet will be made available for sharing.
 
