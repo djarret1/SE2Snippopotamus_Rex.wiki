@@ -1,7 +1,7 @@
 # Acceptance Tests
 
 ## Adding Code Snippets
-Given that the user is on the main view, when a new code snippet is added to the application, then it should appear in the snippet view in the location that was specified by the user.
+Given that the user is on the main view, when a new code snippet is added to the application, then it should appear in the snippet view.
 
 ## Deleting Code Snippets
 Given that the user is on the main view, when a code snippet is deleted from the application, then it should no longer appear in the snippet view.
