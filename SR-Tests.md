@@ -19,7 +19,7 @@ Given that the user has selected a snippet and it is loaded in the snippet view 
 Given that the user has clicked the add tag button in the snippet view, when the user enters a name for a tag and presses save, the tag name will appear in the tags list of the snippet.
 
 ## Untagging Code Snippets
-Given that the user has selected a snippet's tag in the snippet view, when the user clicks the delete snippet button, the tag name will no longer appear in the tags list of the snippet.
+Given that the user has selected a snippet's tag in the snippet view, when the user clicks the delete tag button, the tag name will no longer appear in the tags list of the snippet.
 
 ## Filtering Code Snippets By Tag
 Given that the user is on the main view, when a tag filter is selected from the filters list/drop-down, the snippet view pane should update to show only the snippets that are tagged with the selected tag.
