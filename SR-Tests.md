@@ -12,20 +12,20 @@ Given that the user is on the main screen, when a snippet is clicked by the user
 ## Editing Code Snippets
 Given that the user has selected a snippet and it is loaded in the snippet view pane, when the user makes changes and then clicks save, the changes should be reflected in the snippet when the snippet is viewed again.
 
-## Moving Code Snippets
-Given that the user is on the main screen, when a snippet is drug from one folder to another, then the snippet should now appear in the new folder.
-
 ## Tagging Code Snippets
-Given that the user has clicked the add tag button in the snippet view pane, when the user enters a name for a tag and presses save, the tag name will appear in the tags list of the snippet.
+Given that the user has clicked the add tag button in the snippet view, when the user enters a name for a tag and presses save, the tag name will appear in the tags list of the snippet.
+
+## Untagging Code Snippets
+Given that the user has selected a snippet's tag in the snippet view, when the user clicks the delete snippet button, the tag name will no longer appear in the tags list of the snippet.
 
 ## Filtering Code Snippets By Tag
 Given that the user is on the main screen, when a tag filter is selected from the filters list/drop-down, the snippet view pane should update to show only the snippets that are tagged with the selected tag.
 
 ## Searching Code Snippets
-Given that the user is on the main screen, when the user enters text into the search field, snippets matching their query are displayed.
+Given that the user is on the main view, when the user enters text into the code-search field, snippets matching the query are displayed.
 
 ## Creating An Account on the Server
-Given that the user is on the main screen and does not already have an account on the server, when the user clicks the Create Account button, an account creation page is displayed allowing them to create an account on the server.
+Given that the user is on the main view, when the user clicks the Create Account button, an account creation view is displayed allowing them to create an account on the server.
 
 ## Sharing Snippets
 Given that the user has an account on the server and the user is viewing their snippets, when they check the Share Snippet box on a snippet, that snippet will be made available for sharing.
