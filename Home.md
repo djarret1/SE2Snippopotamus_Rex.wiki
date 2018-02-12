@@ -17,4 +17,4 @@ The application will allow developers to store interesting, useful, and commonly
 
 [Product Backlog](https://github.com/djarret1/SE2Snippopotamus_Rex/wiki/Product-Backlog)
 
-[Burndown Chart](https://github.com/djarret1/SE2Snippopotamus_Rex/wiki/Sprint-Burndown-Chart)
+[Sprint Burndown Chart](https://github.com/djarret1/SE2Snippopotamus_Rex/wiki/Sprint-Burndown-Chart)
