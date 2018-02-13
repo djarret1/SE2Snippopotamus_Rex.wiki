@@ -1,5 +1,5 @@
-| Tasks         | Developers    | Cool  | Estimate (hrs) | Monday | Tuesday | Wednesday | Thursday | Friday |
-| ------------- |:-------------:|:-----:|:--------------:|:------:|:-------:|:---------:|:--------:|:------:|
+| Tasks         | Developers    | Estimate (hrs) | Monday | Tuesday | Wednesday | Thursday | Friday |
+| ------------- |:-------------:|:--------------:|:------:|:-------:|:---------:|:--------:|:------:|
 |Application Architecture|All|4|
 |Add Snippets|Weems|	
 |Delete Snippets|Weems|
