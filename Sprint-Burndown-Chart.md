@@ -4,8 +4,8 @@
 |Add Snippets|Weems|2|	
 |Delete Snippets|Weems|2|0|0|1.5|
 |View/Edit Snippets (Binding)|David|6|2|2|
-|Tag Snippets|Weems|	
-|Untag Snippets|Weems|	
+|Tag Snippets|Weems|4|	
+|Untag Snippets|Weems|2|	
 |Filter Snippets|David|2|2|2|
 |Search Snippets|David|4|4|4|
 |UI Design|All|1|0|
