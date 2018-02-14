@@ -30,9 +30,9 @@ Given that the user is on the main view, when a tag filter is selected from the 
 Given that the user is on the main view, when no tag filter is selected from the filters list, the all local code snippets should be available.
 
 ## Searching Code Snippets
-Given that the user is on the main view, when the user enters text into the code-search field that exists within one or more snippets, then snippets matching the query are displayed.
+Given that the user is on the main view, when the user enters text into the code-search field, and that text exists within one or more snippets, then snippets matching the query are displayed.
 
-Given that the user is on the main view, when the user enters text into the code-search field that does NOT exist within any snippets, then no snippets are displayed.
+Given that the user is on the main view, when the user enters text into the code-search field, and that text does NOT exist within any snippets, then no snippets are displayed.
 
 ## Creating An Account on the Server
 Given that the user is on the main view, when the user clicks the Create Account button, an account creation view is displayed allowing them to create an account on the server.
