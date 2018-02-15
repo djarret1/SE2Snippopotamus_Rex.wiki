@@ -6,7 +6,7 @@
 |View/Edit Snippets (Binding)|David|6|2|2|0|
 |Tag Snippets|Weems|4|	
 |Untag Snippets|Weems|2|	
-|Filter Snippets|David|2|2|2|
+|Filter Snippets|David|2|2|2|2|
 |Search Snippets|David|4|4|4|0|
 |UI Design|All|1|0|
 |UI Implementation|Tyler|4|
