@@ -2,7 +2,7 @@
 | ------------- |:-------------:|:--------------:|:------:|:-------:|:---------:|:--------:|:------:|
 |Application Architecture|All|4|2|1|0|
 |Add Snippets|Weems|2|0|0|0|
-|Delete Snippets|Weems|2|0|0|1.5|0|
+|Delete Snippets|Weems|2|0|0|0|
 |View/Edit Snippets (Binding)|David|6|2|2|0|
 |Tag Snippets|Weems|4|	
 |Untag Snippets|Weems|2|	
