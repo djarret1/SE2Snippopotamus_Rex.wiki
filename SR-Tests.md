@@ -10,7 +10,7 @@ Given that the user is on the main view, when a new code snippet is added to the
 Given that the user is on the main view, when a code snippet is deleted from the application, then it should no longer appear in the snippet view.
 
 ## Viewing Code Snippets
-Given that the user is on the main view, when a snippet is clicked by the user, then it should appear in the snippet view pane with all relevant details displayed.
+Given that the user is on the main view, when a snippet is clicked by the user, then it should appear in the snippet view with all relevant details displayed.
 
 ## Editing Code Snippets
 Given that the user has selected a snippet and it is loaded in the snippet view pane, when the user makes changes and then clicks save, the changes should be reflected in the snippet when the snippet is viewed again.
