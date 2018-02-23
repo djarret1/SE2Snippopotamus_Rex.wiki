@@ -7,7 +7,7 @@
 |Tag Snippets|Weems|4|	
 |Untag Snippets|Weems|2|	
 |Filter Snippets|David|2|2|2|2|
-|Search Snippets|David|4|4|4|0|
+|Search Snippets|David|4|4|4|0|0|0|
 |UI Design|All|1|0|
 |UI Implementation|Tyler|4|
 |Unit Testing|Ras|10|
