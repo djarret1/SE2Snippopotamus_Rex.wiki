@@ -3,18 +3,9 @@
 1. User clicks the plus button located under the list collection.
 2. Snippet editor clears and becomes editable
 3. The user enters the name of the code snippet located in the editor.
-4. The user enters the author of the code snippet located in the editor.
-5. The user enters (or pastes) the code for their snippet.
-6. The user adds any desired notes to the snippet.
-7. The user selects a destination folder for the snippet.
-8. The user clicks the save snippet button.
-9. The user returns to the main view.
-
-**Alternative Flow** - User does not enter the name of the code snippet.
-
-9. The save snippet button is unclickable
-10. The user enters the name of the code snippet.
-11. Resume SF-8.
+4. The user enters (or pastes) the code for their snippet.
+5. The user adds any desired notes to the snippet.
+6. The user clicks the save snippet button.
 
 # Deleting a Code Snippet
 **Standard Flow**- Deleting a code snippet from the local collection.
