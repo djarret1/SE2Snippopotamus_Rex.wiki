@@ -21,8 +21,6 @@ Given that the user has clicked the add tag button in the snippet view, when the
 ## Untagging Code Snippets
 Given that the user has selected a snippet's tag in the snippet view, when the user clicks the delete tag button, the tag name will no longer appear in the tags list of the snippet.
 
-Given that the user has NOT selected a snippet's tag in the snippet view, when the user clicks the delete tag button, then nothing happens.
-
 ## Filtering Code Snippets By Tag
 Given that the user is on the main view, when a tag filter is selected from the filters list, the snippet view should update to show only the snippets that are tagged with the selected tag.
 
