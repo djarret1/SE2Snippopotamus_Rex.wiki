@@ -9,5 +9,5 @@
 |Filter Snippets|David|2|2|2|2|2|
 |Search Snippets|David|4|4|4|0|0|0|
 |UI Design|All|1|0|0|0|0|0|
-|UI Implementation|Tyler|4|1|1|1|1|
+|UI Implementation|Tyler|4|1|1|1|1|0|
 |Unit Testing|Ras|10|4|4|4|4|2|
