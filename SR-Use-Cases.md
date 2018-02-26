@@ -56,7 +56,19 @@
 4. Tag is populated into the filter box
 5. Snippet is now tagged.
 
-**Alternative Flow** - User selects pre-existing tag
+**Alternative Flow** - User selects existing tag
 A2. User clicks the drop-down box next to the "Add Tag" text box.
 A3. User selects the tag.
 A4. Resume SF 3.
+
+**Alternative Flow** - User selects existing snippet to tag
+A1. User selects a snippet from the list.
+A2. Snippet data is loading into the editor.
+A3. Resume SF 2.
+
+# Untag a Code Snippet
+**Standard Flow** - Untag a code snippet.
+1. User selects an existing code snippet.
+2. The snippet data loads into the editor.
+3. User clicks the minus button next to the "Add Tag" text box.
+4. The tag is removed from the snippet.
