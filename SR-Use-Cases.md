@@ -47,3 +47,16 @@
 1. User enters text they want to search for in the search text box above the list.
 2. The list filters by the users text
 3. The list contains snippets that contain the specified text characters.
+
+# Tagging Code Snippets
+**Standard Flow** - Tag code snippets
+1. User adds a new code snippet
+2. User types in a new tag at the bottom of the editor window
+3. User hits the plus button next to the "Add Tag" text box.
+4. Tag is populated into the filter box
+5. Snippet is now tagged.
+
+**Alternative Flow** - User selects pre-existing tag
+A2. User clicks the drop-down box next to the "Add Tag" text box.
+A3. User selects the tag.
+A4. Resume SF 3.
