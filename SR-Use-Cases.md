@@ -28,3 +28,10 @@
 1. User selects a stored code snippet from the list of snippets on the left.
 2. The snippet and information populates the snippet editor
 3. The snippet details is populated in the bottom section labeled "Snippet Details"
+
+# Edit Code Snippets
+**Standard Flow** - Edit stored code snippets
+1. User selects a code snippet from the list
+2. The editor populates with the snippets data
+3. User can edit that data
+4. User must hit "Save Code" button to save changes
