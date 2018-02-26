@@ -22,3 +22,9 @@
 2. User clicks the minus button located under the list collection.
 3. Code snippet is deleted from the data storage.
 4. List is updated with the selected snippet removed.
+
+# Viewing Code Snippets
+**Standard Flow** - View stored code snippets
+1. User selects a stored code snippet from the list of snippets on the left.
+2. The snippet and information populates the snippet editor
+3. The snippet details is populated in the bottom section labeled "Snippet Details"
