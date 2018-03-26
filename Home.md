@@ -21,7 +21,7 @@ The application will allow developers to store interesting, useful, and commonly
 
 ## Installation Instructions
 
-# Snippopotamus Rex (Client)
+## Snippopotamus Rex (Client)
 
 1. Install Java 9 (http://www.oracle.com/technetwork/java/javase/downloads/jdk9-downloads-3848520.html)
 2. Get Eclipse IDE for Java Developers (http://www.eclipse.org/downloads/eclipse-packages/)
