@@ -13,4 +13,14 @@
 
 # Sprint 2 Backlog
 
-Todo
+## Admin Application
+
+* As an admin, I want to be able to tag code snippets, so that I can organize snippets on the server.
+* As an admin, I want to be able to untag code snippets, so that I can ensure that snippets have the correct tags.
+* As an admin, I want to be able to approve snippets, so that snippets can be shared between users.
+* As an admin, I want to be able to deny snippets, so that incorrect or spam snippets are not shared between users.
+* As an admin, I want to be able to delete snippets, so that incorrect of spam snippets are not shared between users.
+* As an admin, I want to be able to filter snippets, so that I can easily view snippets grouped in diferrent ways.
+
+## Server
+
