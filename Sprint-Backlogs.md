@@ -11,7 +11,7 @@
 * As a developer, I want to be able to filter snippets based on tags, so that I can see my snippets grouped in different ways.
 * As a developer, I want to be able to search for specific code within my snippets, so that I can locate them based on some piece of code I remember.
 
-# Sprint 2 Backlog
+# Snippopotamus Sprint 2 Backlog
 
 ## Admin Application
 
