@@ -21,3 +21,12 @@
 * As an administrator, I want to be notified when a snippet is flagged by a user, so that I can inspect it.
 * As an administrator, I want to be able to block accounts, so that misbehaving users can be dealt with.
 * As an administrator, I want to be able to delete accounts, so that misbehaving users can be dealt with.
+
+## Server
+
+* As a server, I want to be able to validate a user, so that only verified users can use the system.
+* As a server, I want to be able to receive snippets from a client, so that snippets can be reviewed by an admin.
+* As a server, I want to be able to receive a query for new snippets from a client, so that I can check if new snippets have been added.
+* As a server, I want to be able to notify a client that new snippets are available, so that the new snippets can be shared.
+* As a server, I want to be able to send new snippets to a client, so that the client's library of snippets is up to date.
+* As a server, I want to be able to receive a query for new snippets from an admin client, so that I can check if new snippets have been added that need to be reviewed.
