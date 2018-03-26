@@ -18,3 +18,11 @@ The application will allow developers to store interesting, useful, and commonly
 [Product Backlog](https://github.com/djarret1/SE2Snippopotamus_Rex/wiki/Product-Backlog)
 
 [Sprint Burndown Chart](https://github.com/djarret1/SE2Snippopotamus_Rex/wiki/Sprint-Burndown-Chart)
+
+## Installation Instructions
+
+# Snippopotamus Rex (Client)
+
+1. Install Java 9 (http://www.oracle.com/technetwork/java/javase/downloads/jdk9-downloads-3848520.html)
+2. Get Eclipse IDE for Java Developers (http://www.eclipse.org/downloads/eclipse-packages/)
+3. Import the Snippopotamus Rex client application project into Eclipse
