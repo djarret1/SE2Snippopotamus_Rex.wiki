@@ -15,12 +15,14 @@
 
 ## Admin Application
 
-* As an admin, I want to be able to tag code snippets, so that I can organize snippets on the server.
-* As an admin, I want to be able to untag code snippets, so that I can ensure that snippets have the correct tags.
-* As an admin, I want to be able to approve snippets, so that snippets can be shared between users.
-* As an admin, I want to be able to deny snippets, so that incorrect or spam snippets are not shared between users.
-* As an admin, I want to be able to delete snippets, so that incorrect of spam snippets are not shared between users.
-* As an admin, I want to be able to filter snippets, so that I can easily view snippets grouped in different ways.
+* As an administrator, I want to be able to approve snippets, so that only moderated data is added to the server.
+* As an administrator, I want to be able to disable flagged snippets temporarily, so that I can review them and decide what to do next.
+* As an administrator, I want to be able to change snippet tags, so that snippets are organized properly.
+* As an administrator, I want to be able to edit snippets, so that only correct data is on the server.
+* As an administrator, I want to be able to code snippets, so that instead of editing a snippet I can add a new correct version.
+* As an administrator, I want to be able to delete snippets, so that incorrect or inappropriate snippets don't clog up the user experience.
+* As an administrator, I want to be able to search snippets, so that I can more easily locate snippets.
+* As an administrator, I want to be able to filter snippets, so that I can easily view snippets grouped in different ways.
 
 ## Server
 
