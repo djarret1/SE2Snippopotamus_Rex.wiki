@@ -26,10 +26,10 @@
 
 ## Server
 
+* As a server, I want to be able to add a user, so that new users may share snippets.
 * As a server, I want to be able to validate a user, so that only verified users can use the system.
-* As a server, I want to be able to receive snippets from a client, so that snippets can be reviewed by an admin.
-* As a server, I want to be able to receive a query for new snippets from a client, so that I can check if new snippets have been added.
-* As a server, I want to be able to notify a client that new snippets are available, so that the new snippets can be shared.
-* As a server, I want to be able to send new snippets to a client, so that the client's library of snippets is up to date.
-* As a server, I want to be able to receive a query for new snippets from an admin client, so that I can check if new snippets have been added that need to be reviewed.
+* As a server, I want to be able to add a snippet, so that snippets will be available for users.
+* As a server, I want to be able to tag a snippet, so that snippets will be organized on the server.
+* As a server, I want to be able to untag a snippet, so that snippets will be organized on the server.
+* As a server, I want to be able to send all snippets to a client, so that a client's collection of snippets will be up to date.
 
