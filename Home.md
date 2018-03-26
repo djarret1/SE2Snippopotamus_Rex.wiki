@@ -6,6 +6,12 @@ This wiki will document the requirements and manual testing for each component o
 
 The application will allow developers to store interesting, useful, and commonly used code snippets in a centralized location. The developer can organize their snippets in by using custom tags. Snippets can be shared with other developers through a moderated, centralized server. An Eclipse plugin will allow the developer to import commonly-used code snippets into the Eclipse IDE from their local snippet collection, or from the central server.
 
+## Links to Applications
+
+[Snippopotamus Rex Client Application](https://github.com/djarret1/SE2Snippopotamus_Rex)
+[Snippopotamus Rex Admin Application]()
+[Snippopotamus Rex Server Application](https://github.com/djarret1/SnippopotamusServer)
+
 ## Documentation
 [Requirements](https://github.com/djarret1/SE2Snippopotamus_Rex/wiki/SR-Requirements)
 
