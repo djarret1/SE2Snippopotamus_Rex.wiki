@@ -9,7 +9,9 @@ The application will allow developers to store interesting, useful, and commonly
 ## Links to Applications
 
 [Snippopotamus Rex Client Application](https://github.com/djarret1/SE2Snippopotamus_Rex)
+
 [Snippopotamus Rex Admin Application]()
+
 [Snippopotamus Rex Server Application](https://github.com/djarret1/SnippopotamusServer)
 
 ## Documentation
