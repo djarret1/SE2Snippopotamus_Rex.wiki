@@ -26,7 +26,7 @@
 5. The user clicks the [?] button to remove the flag from the snippet.
 6. The snippet is returned to the list of publicly available snippets
 
-# reviewing a flagged snippet, and removing it.
+# Reviewing a flagged snippet, and removing it.
 **Standard Flow** - Reviewing a flagged snippet, and removing it.
 1. User clicks the Flagged button to view a list of snippets 
 2. List of snippets clears, and is repopulated with only snippets flagged for review.
