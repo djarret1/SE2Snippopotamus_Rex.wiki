@@ -28,7 +28,6 @@
 * As a server, I want to be able to add a user, so that new users may share snippets.
 * As a server, I want to be able to validate a user, so that only verified users can use the system.
 * As a server, I want to be able to add a snippet, so that snippets will be available for users.
-* As a server, I want to be able to tag a snippet, so that snippets will be organized on the server.
-* As a server, I want to be able to untag a snippet, so that snippets will be organized on the server.
+* As a server, I want to be able to update an existing snippet, so that snippets can be reorganized.
 * As a server, I want to be able to send all snippets to a client, so that a client's collection of snippets will be up to date.
 
