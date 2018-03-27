@@ -17,6 +17,8 @@ The application will allow developers to store interesting, useful, and commonly
 ## Documentation
 [Requirements](https://github.com/djarret1/SE2Snippopotamus_Rex/wiki/SR-Requirements)
 
+[Server Command Documentation](https://github.com/djarret1/SE2Snippopotamus_Rex/wiki/Server-Command-Documentation)
+
 [Use Cases](https://github.com/djarret1/SE2Snippopotamus_Rex/wiki/SR-Use-Cases)
 
 [Tests](https://github.com/djarret1/SE2Snippopotamus_Rex/wiki/SR-Tests)
