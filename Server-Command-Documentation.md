@@ -14,4 +14,9 @@ A valid Code Snippet must be sent as an array containing the following informati
 
 ### Server Commands
 
-
+1. COMMAND_ADD - Sending this message followed by a valid Code Snippet will add the Code Snippet to the server
+2. COMMAND_DUMP - Sending this message will send all the Code Snippets to the client. 
+3. COMMAND_NEW_USER - Sending this message along with a valid user name will add a user to the system.
+4. COMMAND_TAG_SNIPPET - Sending this message along with a valid user name, a valid snippet name, and a tag will add the tag to the corresponding Code Snippet.
+5. COMMAND_UNTAG_SNIPPET - Sending this message along with a valid user name, a valid snippet name, and a tag will remove the tag to the corresponding Code Snippet.
+6. COMMAND_TERMINATE - Sends the terminate command to the server.
