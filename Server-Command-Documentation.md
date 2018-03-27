@@ -2,21 +2,27 @@
 
 ## Valid Message Format
 
-### Code Snippet
+Messages sent to the server are sent in the form of a dictionary.
 
-A valid Code Snippet must be sent as an array containing the following information:
-
-1. A username - a string
-2. A name - a string
-3. A description - a string
-4. Some code - a string
-5. Any tags  - an array of strings
-
-### Server Commands
-
-1. COMMAND_ADD - Sending this message followed by a valid username and a valid Code Snippet will add the Code Snippet to the server
-2. COMMAND_DUMP - Sending this message along with a valid username will send all the Code Snippets to the client. 
-3. COMMAND_NEW_USER - Sending this message along with a valid username will add a user to the system.
-4. COMMAND_TAG_SNIPPET - Sending this message along with a valid username, a valid snippet name, and a tag will add the tag to the corresponding Code Snippet.
-5. COMMAND_UNTAG_SNIPPET - Sending this message along with a valid username, a valid snippet name, and a tag will remove the tag to the corresponding Code Snippet.
-6. COMMAND_TERMINATE - Sending this message along with a valid username, sends the terminate command to the server.
+Every message sent to the server must include:
+* a MSG_ID key, followed by a value representing the command.
+* a MSG_USER_NAME key, with a valid user-name value.
+ 
+The COMMAND_ADD adds a code snippet to the server (duplicates will be rejected)
+This requires the aforementioned data, as well as:
+* MSG_NAME: the name of the code snippet
+* MSG_DESC: its description
+* MSG_CODE: the code stored in the snippet
+* MSG_TAGS: a list of tags for the snippet
+ 
+The COMMAND_DUMP requests a full data dump from the server.
+* MSG_ID: COMMAND_DUMP
+This data is in the form of a string with each snippet delimited by ascending numeric values.
+ 
+The COMMAND_NEW_USER adds a new user to the system.
+* MSG_USER_NAME: the username to add (duplicates rejected)
+ 
+The COMMAND_UPDATE will update an existing snippet. It requires all of the
+same information that would be required if you were adding a new snippet.
+ 
+COMMAND_TERMINATE kills the server. 
