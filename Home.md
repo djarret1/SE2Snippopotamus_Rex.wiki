@@ -21,7 +21,7 @@ The application will allow developers to store interesting, useful, and commonly
 
 [Client App Use Cases](https://github.com/djarret1/SE2Snippopotamus_Rex/wiki/Client-App-Use-Cases)
 
-[Server App Use Cases]()
+[Server App Use Cases](https://github.com/djarret1/SE2Snippopotamus_Rex/wiki/Admin-App-Use-Cases)
 
 [Tests](https://github.com/djarret1/SE2Snippopotamus_Rex/wiki/SR-Tests)
 
