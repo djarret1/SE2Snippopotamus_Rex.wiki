@@ -19,7 +19,7 @@ The application will allow developers to store interesting, useful, and commonly
 
 [Server Command Documentation](https://github.com/djarret1/SE2Snippopotamus_Rex/wiki/Server-Command-Documentation)
 
-[Client App Use Cases](https://github.com/djarret1/SE2Snippopotamus_Rex/wiki/SR-Use-Cases)
+[Client App Use Cases](https://github.com/djarret1/SE2Snippopotamus_Rex/wiki/Client-App-Use-Cases)
 
 [Server App Use Cases]()
 
