@@ -43,22 +43,7 @@ As a developer, I want to be able to report snippets to an administrator, so tha
 
 ## Admin Application
 
-* As an administrator, I want to be able to approve snippets, so that only moderated data is added to the server.
-* As an administrator, I want to be able to disable flagged snippets temporarily, so that I can review them and decide what to do next.
-* As an administrator, I want to be able to change snippet tags, so that snippets are organized properly.
-* As an administrator, I want to be able to edit snippets, so that only correct data is on the server.
-* As an administrator, I want to be able to add code snippets, so that instead of editing a snippet I can add a new correct version.
-* As an administrator, I want to be able to delete snippets, so that incorrect or inappropriate snippets don't clog up the user experience.
-* As an administrator, I want to be able to search snippets, so that I can more easily locate snippets.
 * As an administrator, I want to be notified when a snippet is flagged by a user, so that I can inspect it.
 * As an administrator, I want to be able to block accounts, so that misbehaving users can be dealt with. 
 * As an administrator, I want to be able to delete accounts, so that misbehaving users can be dealt with.
 
-## Server 
-
-* As a server, I want to be able to add a user, so that new users may share snippets.
-* As a server, I want to be able to validate a user, so that only verified users can use the system.
-* As a server, I want to be able to add a snippet, so that snippets will be available for users.
-* As a server, I want to be able to tag a snippet, so that snippets will be organized on the server.
-* As a server, I want to be able to untag a snippet, so that snippets will be organized on the server.
-* As a server, I want to be able to send all snippets to a client, so that a client's collection of snippets will be up to date.
