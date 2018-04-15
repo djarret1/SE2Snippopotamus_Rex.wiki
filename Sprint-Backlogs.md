@@ -51,7 +51,7 @@ As a developer, I want to be able to report snippets to an administrator, so tha
 * As an administrator, I want to be able to delete snippets, so that incorrect or inappropriate snippets don't clog up the user experience.
 * As an administrator, I want to be able to search snippets, so that I can more easily locate snippets.
 * As an administrator, I want to be notified when a snippet is flagged by a user, so that I can inspect it.
-* As an administrator, I want to be able to block accounts, so that misbehaving users can be dealt with.* 
+* As an administrator, I want to be able to block accounts, so that misbehaving users can be dealt with. 
 * As an administrator, I want to be able to delete accounts, so that misbehaving users can be dealt with.
 
 ## Server 
