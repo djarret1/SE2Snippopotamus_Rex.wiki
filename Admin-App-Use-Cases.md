@@ -34,17 +34,3 @@
 4. The user reviews the contents of the snippet.
 5. The user clicks the Deny button to remove the snippet.
 6. The snippet is removed from the server, and deleted locally. 
-
- # Connecting to the server.
-**Standard Flow** - Connecting to the server.
-1. User clicks the [?] button to connect to a server.
-2. The user is prompted for the server address, and their login credentials. 
-3. After the user has entered their credentials the admin app attempts to open a connection to the server.
-4. After connection to the server, the app attempts to authenticate with the credentials provided by the user. 
-5. The user is informed that they have been successfully connected. 
-
-Alternative Flow - Admin app can't connect to server 
-A4. User is informed that a connection couldn't be made to the server, and recommends that they check the address provided, and network connectivity.
-
-Alternative Flow - Invalid credentials 
-A5. The user is informed that their credentials have been rejected by the server, the app suggests that they double check their credentials and that the correct server address has been entered. 
