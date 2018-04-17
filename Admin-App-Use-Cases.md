@@ -9,14 +9,6 @@
 7. The tag is removed with the snippet
 8. The snippet is returned to the list of publicly available snippets.
 
-# Changing the name of a snippet.
-**Standard Flow** - Changing the name of a snippet.
-1. User clicks a snippet
-2. User Clicks the details tab on the right hand side of the application 
-3.The user clicks on the name field.
-4. The user edits the name of the snippet.
-5. The name of the snippet is updated to reflect the change.
-
 # Reviewing a flagged snippet, and making it accessible to users again.
 **Standard Flow** - Reviewing a flagged snippet, and keeping it.
 1. User toggles the flagged button to view a list of snippets 
