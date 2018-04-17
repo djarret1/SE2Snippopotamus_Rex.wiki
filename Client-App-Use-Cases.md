@@ -63,3 +63,52 @@ A3. Resume SF 2.
 2. The snippet data loads into the editor.
 3. User clicks the minus button next to the "Add Tag" text box.
 4. The tag is removed from the snippet.
+
+# Adding a Snippet From the Server
+**Standard Flow** 
+1. User clicks "Add From Server" button.
+2. User enters their username.
+3. Server snippets are displayed.
+4. User selects a snippet in the list of snippets on the server
+5. User views the snippet.
+6. User clicks "Select Snippet" button. 
+7. Snippet appears in the Selected Snippets list.
+8. User clicks "Add to My Snippets"
+9. The snippets are transferred from the server to the user's snippet library.
+
+**Alternative Flow** - Username not recognized
+A2. User enters their username.
+A3. Username is not recognized.
+A4. User is returned to main window.
+
+**Alternative Flow** - User doesn't clears Selected Snippets
+A7. Snippet appears in the Selected Snippet list.
+A8. User clicks "Clear All" button. 
+A9. The Selected Snippets are cleared.
+
+**Alternative Flow** - User searches for snippet.
+A3. Server snippets are displayed.
+A4. User adds a search term to the search text field.
+A5. Matching snippets are displayed
+Cont. Standard Flow at 4
+
+**Alternative Flow** - User filters tags
+A3. Server Snippets are displayed
+A4. User filters snippets based on tag
+A5. Matching snippets are displayed
+Cont. Standard Flow at 4 
+
+# Sharing a Snippet to the Server
+**Standard Flow**
+1. User selects a snippet they want to share.
+2. User clicks "Share Snippet" button.
+3. User enters their username.
+4. User is given confirmation if snippets is added to the server.
+
+**Alternative Flow** - Username not recognized
+A4. Username is not recognized.
+A5. User is returned to main menu.
+
+**Alternative Flow** - Snippet exists on server
+A4. User is notified that the snippet already exists on the server.
+
