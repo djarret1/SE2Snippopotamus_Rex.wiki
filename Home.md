@@ -8,7 +8,7 @@ The application will allow developers to store interesting, useful, and commonly
 
 ## Testing 
 
-### **In order to run unit tests related to Server.class, the python server must be running. From within the project select server.py and run as a Python Run before running unit tests.**
+### **In order to run unit tests related to Server.class, the Python server application must be running. From within the project select server.py and run as a Python Run before running unit tests.**
 
 
 ## Links to Applications
