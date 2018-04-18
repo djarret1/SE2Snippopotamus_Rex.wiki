@@ -1,8 +1,8 @@
-# Adding a Code Snippet from the Server - Client
+# Adding a Code Snippet from the Server
 
 Clicked Add Snippet from Server. Entered username. Selected snippet from the list. Clicked Select Snippet. Snippet appeared in selected snippets list. Clicked Add to My Snippets. Closed window. Verified snippet had been added to my local snippets. Repeated process only this time selecting multiple snippets. Result was the same. Repeated the process using the search feature. Result was the same. Repeated the process using the filter feature. Result was the same. 
 
-# Sharing a Code Snippet to the Server - Client
+# Sharing a Code Snippet to the Server
 
 Selected a snippet from the collection. Clicked Share Snippet. Entered user name. Was notified that snippet was added to the server. Checked the server’s snippet collection to verify snippet was added.
 
