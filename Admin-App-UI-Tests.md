@@ -57,7 +57,7 @@
 ### Changing the Snippet Description
 1. Select a snippet
 2. Click the _Details_ tab
-3. Click the Description box
+3. Click the _Description_ box
 4. Change the text
 5. Select a different snippet
 6. Select the first snippet again
