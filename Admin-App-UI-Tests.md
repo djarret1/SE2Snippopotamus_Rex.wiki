@@ -45,10 +45,23 @@
 2. Verify that the _Details_ tab opens and the _Tags_ tab closes
 3. Verify the fields show up in _Details_
 
-### Changing the Snippet name
+### Changing the Snippet Name
 1. Select a snippet
 2. Click the _Details_ tab
 3. Click the _Name_ text box
 4. Type a new name
 5. Verify the name changes in the top
 6. Verify the snippet name changes in the list view
+
+
+### Changing the Snippet Description
+1. Select a snippet
+2. Click the _Details_ tab
+3. Click the Description box
+4. Change the text
+5. Select a different snippet
+6. Select the first snippet again
+7. Verify the description changed
+8. Close the application
+9. Open the application
+10. Verify the same snippet's description is changed
