@@ -6,6 +6,8 @@
 ## Adding Code Snippets
 Given that the user is on the main view, when a new code snippet is added to the application, then it should appear in the snippet view.
 
+Given that the user is on the main view, when they click Add Snippets from Server, they should be shown all the snippets on the server and allowed to select snippets which will be added to their snippets.
+
 ## Deleting Code Snippets
 Given that the user is on the main view, when a code snippet is deleted from the application, then it should no longer appear in the snippet view.
 
