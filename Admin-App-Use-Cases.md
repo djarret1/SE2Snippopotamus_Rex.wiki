@@ -26,3 +26,17 @@
 4. The user reviews the contents of the snippet.
 5. The user clicks the Deny button to remove the snippet.
 6. The snippet is removed from the server, and deleted locally. 
+
+# Adding a User to the Server
+**Standard Flow**
+1. User clicks the _User Options_ tab
+2. User enters the name to be added
+3. User clicks _Add User_
+4. The name is added to the server
+
+# Removing a User from the Server
+**Standard Flow**
+1. User clicks the _User Options_ tab
+2. User enters the name to be removed
+3. User clicks _Remove User_
+4. The name is removed from the server
