@@ -8,7 +8,7 @@ The application will allow developers to store interesting, useful, and commonly
 
 ## Logging in
 
-In order to login to any server related features you must first create a user in the Admin application. There currently exists a **test_user** account which you can use to demonstrate functionality.
+In order to login to use any server related features you must first create a user in the Admin application. There currently exists a **test_user** account which you can use to demonstrate functionality.
 
 ## Testing 
 
