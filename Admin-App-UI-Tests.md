@@ -65,3 +65,17 @@
 8. Close the application
 9. Open the application
 10. Verify the same snippet's description is changed
+
+# User Options
+
+### Adding a new user
+1. Click the _User Options_ tab in the left pane
+2. Type the user's name in the text box
+3. Click the _Add User_ button
+4. Verify the name was added to the server
+
+### Removing a user
+1. Click the _User Options_ tab in the left pane
+2. Type the user's name in the text box
+3. Click the _Remove User_ button
+4. Verify the name was removed from the server
