@@ -6,6 +6,11 @@ This wiki will document the requirements and manual testing for each component o
 
 The application will allow developers to store interesting, useful, and commonly used code snippets in a centralized location. The developer can organize their snippets in by using custom tags. Snippets can be shared with other developers through a moderated, centralized server. An Eclipse plugin will allow the developer to import commonly-used code snippets into the Eclipse IDE from their local snippet collection, or from the central server.
 
+## Testing 
+
+### **In order to run unit tests related to Server.class, the python server must be running. From within the project select server.py and run as a Python Run before running unit tests.**
+
+
 ## Links to Applications
 
 [Snippopotamus Rex Client Application](https://github.com/djarret1/SE2Snippopotamus_Rex)
