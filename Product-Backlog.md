@@ -6,8 +6,6 @@
 * As a developer, I want to be able to share my snippets, so that others may benefit from them.
 * As a developer, I want to be able to remove code snippets that I've shared from the server, so that I can cover up my plagiarizing ways.
 * As a developer, I want to import snippets that others have shared, so that I have them stored locally.
-* As a developer, I want to be able to report snippets to an administrator, so that they can be reviewed.
-* As a developer, I want to export my snippets to Eclipse, so that they're available to me while I'm coding in the IDE.
 
 ## Administration Application
 
