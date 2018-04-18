@@ -38,6 +38,8 @@ The application will allow developers to store interesting, useful, and commonly
 
 [Sprint 2 Burndown Chart](https://github.com/djarret1/SE2Snippopotamus_Rex/wiki/Sprint-2-Burndown-Chart)
 
+[Sprint 3 Burndown Chart](https://github.com/djarret1/SE2Snippopotamus_Rex/wiki/Sprint-3-Burndown-Chart)
+
 ## Installation Instructions
 
 ## Snippopotamus Rex (Client)
